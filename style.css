@@ -12,6 +12,14 @@ font-family: Arial, sans-serif;
 line-height: 1.6;
 }
 
+html {
+ scroll-behavior: smooth;
+}
+section {
+ padding: 40px 20px;
+ margin-bottom: 30px;
+}
+
 nav {
 background-color: navy;
 color: white;
@@ -146,5 +154,25 @@ text-align: center;
  padding: 20px;
  margin-top: 20px;
 }
-
+@media screen and (max-width: 768px) {
+ 
+  body {
+  width: 100%;
+  overflow-x: hidden;
+    }
+ section {
+ width: 100%;
+ padding: 30px 15px;
+ margin-bottom: 20px;
+    }
+nav ul li {
+display: inline-block;
+margin: 5px;
+   }
+img
+ {
+max-width: 100%;
+height: auto;
+  }
+  }
 
